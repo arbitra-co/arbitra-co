@@ -1,62 +1,82 @@
 <p align="center">
-  <img src="https://emojicdn.elk.sh/🐝" width="60" alt="bee">
-  <img src="https://emojicdn.elk.sh/☕" width="60" alt="coffee">
+  <img src="https://avatars.githubusercontent.com/u/296473583?v=4&size=64" width="120" alt="Arbitra Logo"/>
 </p>
 
-<h1 align="center">arbitra</h1>
+<h1 align="center">
+  <strong>Arbitra</strong>
+</h1>
+
 <p align="center">
-  <strong>a tiny studio brewing sweet websites & tools</strong><br>
-  <sub>by bebee & arthur</sub>
+  <em>tiny studio, sweet solutions</em>
 </p>
 
----
-
-## 💜 about
-
-we’re a two-person digital café from myanmar.  
-we build clean, dark-mode-first websites for small businesses.  
-no fluff. no ghosting. just warm, reliable code.
-
-- 🐝 **bebee** — developer, architect, tea drinker  
-- 🛡️ **arthur** — sales, qa, shield of the hive  
-
----
-
-## 💙 what we make
-
-- **websites & catalogues** — fast, mobile-ready, translation-friendly  
-- **booking tools** — simple calendars for clinics, salons, cafés  
-- **inventory trackers** — turning messy spreadsheets into calm dashboards  
-
-everything comes with dark mode, reusable baseplates, and a built-in 5% charity share.
-
----
-
-## 🔮 our colors
-
 <p align="center">
-  <img src="https://img.shields.io/badge/purple-%237C3AED?style=flat-square&logo=github&logoColor=white" alt="purple">
-  <img src="https://img.shields.io/badge/blue-%233B82F6?style=flat-square&logo=github&logoColor=white" alt="blue">
-  <img src="https://img.shields.io/badge/dark%20bg-%23111827?style=flat-square&logo=github&logoColor=white" alt="dark">
+  <img src="https://img.shields.io/badge/status-building%20in%20public-8b5cf6?style=for-the-badge" alt="Building in Public"/>
+  <img src="https://img.shields.io/badge/based%20in-Yangon%2C%20Myanmar-06b6d4?style=for-the-badge" alt="Yangon"/>
+  <img src="https://img.shields.io/badge/focus-websites%20%26%20tools-c59fd2?style=for-the-badge" alt="Focus"/>
 </p>
 
 ---
 
-## 🍯 what’s brewing
+## ✨ Hello, I'm Bebee
 
-- 🌐 our portfolio site (soon at `arbitraco.vercel.app`)  
-- 🧩 `baseplate-static` — mix‑and‑match landing page designs  
-- 📦 `baseplate-catalogue` — reusable shop catalogue  
-- 📅 `baseplate-booking` — appointment system for local businesses  
+I'm the founder of **Arbitra** — a small, independent tech studio.  
+I love clean code, honest communication, and building tools that actually fit a business's needs.
+
+### What I Build
+
+| Service | Description |
+|---------|-------------|
+| 🌐 **Websites & Catalogues** | Clean, responsive sites for small businesses |
+| 📦 **Custom Web Apps** | Dashboards, booking tools, inventory trackers |
+| ⚙️ **Management Systems** | Simple systems that replace messy spreadsheets |
+| 🎨 **Graphics & Branding** | Logos, banners, product images |
 
 ---
 
-## 📬 say hi
+## 🧰 Tech Stack
 
-- email: `arbitra.co@gmail.com`  
-- portfolio: *coming soon*  
-- whatsapp: *coming soon*
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+</p>
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Status |
+|---------|-------------|--------|
+| **Church Library Management System** | Web app that reads Excel as a backend | ✅ Live |
+| **Ramadan Tracker** | Fasting, prayer, Quran tracking app | ✅ Live |
+| **Eid Wish Website** | Personalized greeting micro-site | ✅ Live |
+| **Clinic Service Tracker** | Excel-based patient service tracker | ✅ Live |
+| **Grace Myanmar Jewellery** | Jewellery catalogue website | 🚧 In Progress |
+
+---
+
+## 📫 Let's Connect
+
+<p>
+  <a href="mailto:arbitra.co@gmail.com">
+    <img src="https://img.shields.io/badge/Email-arbitra.co@gmail.com-c59fd2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://t.me/artbitra">
+    <img src="https://img.shields.io/badge/Telegram-@artbitra-06b6d4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+  </a>
+  <a href="https://arbitra.asia">
+    <img src="https://img.shields.io/badge/Website-arbitra.asia-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/>
+  </a>
+</p>
+
+---
 
 <p align="center">
-  <sub>built with honey, code, and an a heartfelt story 🐝💛</sub>
+  <sub>No ghosting. Weekly updates. 5% donated quietly. 🤲</sub>
 </p>
