@@ -67,7 +67,7 @@ I love clean code, honest communication, and building tools that actually fit a 
   <a href="mailto:arbitra.co@gmail.com">
     <img src="https://img.shields.io/badge/Email-arbitra.co@gmail.com-c59fd2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://t.me/artbitra">
+  <a href="https://t.me/artbitra_asia">
     <img src="https://img.shields.io/badge/Telegram-@artbitra-06b6d4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
   <a href="https://arbitra.asia">
